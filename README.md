@@ -7,7 +7,7 @@
 Bots, hosting panels and VPS automation. Running my own store since [year].
 
 [![GitHub](https://img.shields.io/badge/GitHub-MrRangerXD-181717?style=for-the-badge&logo=github)](https://github.com/MrRangerXD)
-[![Store](https://img.shields.io/badge/Store-[name]-FF8C00?style=for-the-badge)]([store link])
+[![Store](https://img.shields.io/badge/Store-[name]-FF8C00?style=for-the-badge)](https://lazulistore.sellauth.com)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord)]([invite])
 
 ![Profile Views](https://komarev.com/ghpvc/?username=MrRangerXD&style=flat-square&color=orange&label=PROFILE+VIEWS)
