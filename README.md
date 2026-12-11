@@ -40,7 +40,7 @@ Self taught with AI, no courses. I break things to learn how they work, then reb
 
 - **[NBC Prime](https://nbcprime.vercel.app)** — Discord nuke bot, full stack. React, Node, Postgres on Supabase. Wipes and rebuilds a server in seconds. [Code](https://github.com/MrRangerXD/nbcprime-web)
 - **[Zensei-VPS](https://github.com/MrRangerXD/Zensei-VPS)** — VPS provisioning and management panel, Nix based.
-- **[panel name]([link])** — hosting control panel.
+- **[panel name](https://github.com/MrRangerXD/Aetherpanel)** — hosting control panel. ( in development )
 - **[PrismXGPT](https://prismxgpt.lovable.app)** — AI assistant.
 
 ## Stats
@@ -58,6 +58,6 @@ Self taught with AI, no courses. I break things to learn how they work, then reb
 
 <div align="center">
 
-**[store link]** · **[X link]**
+**https://lazulistore.sellauth.com** · **https://youtube.com/@ZenseiBabeOfficial**
 
 </div>
